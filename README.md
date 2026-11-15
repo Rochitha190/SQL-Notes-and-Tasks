@@ -1,13 +1,45 @@
-This repository contains a collection of SQL tasks and practice exercises completed to strengthen my understanding of SQL and database concepts. The tasks demonstrate my ability to write and execute SQL queries for retrieving, filtering, sorting, grouping, and analyzing data.
+# SQL Tasks & Practice
 
-📚 Topics Covered :-
-- SQL queries and commands
-- Data retrieval and filtering
-- Sorting and grouping data
-- Aggregate functions
-- Joins and relationships between tables
+This repository contains a collection of SQL notes, tasks, and practical exercises completed as part of my Data Analytics learning journey.
+
+The purpose of this repository is to strengthen my understanding of SQL concepts and develop practical skills in querying, managing, and analyzing structured data using MySQL.
+
+## 📚 Topics Covered
+
+- Introduction to SQL
+- SQL Queries and Commands
+- Data Retrieval and Filtering
+- Sorting and Grouping Data
+- Aggregate Functions
+- Joins and Relationships
 - Subqueries
-- Data manipulation and database operations
-- Practical SQL problem-solving
+- Stored Procedures
+- Triggers
+- Data Manipulation and Database Operations
+- Practical SQL Exercises
 
-These tasks are part of my learning journey in Data Analytics and showcase my hands-on practice with SQL for working with structured data and extracting meaningful information.
+## 🛠️ Technologies & Tools
+
+- SQL
+- MySQL
+- Git & GitHub
+
+## 🎯 Learning Objectives
+
+Through these tasks and exercises, I aim to:
+
+- Develop strong SQL querying skills.
+- Understand relational database concepts.
+- Retrieve, filter, and manipulate data.
+- Perform data analysis using SQL queries.
+- Improve logical thinking and problem-solving skills.
+- Apply SQL concepts to practical data scenarios.
+
+## 📂 Repository Contents
+
+This repository includes PDF notes and practical exercises covering different SQL concepts. New learning materials and assignments will be added as I progress.
+
+## 🚀 Learning Journey
+
+This repository reflects my continuous learning and hands-on practice with SQL as I work towards building my career in Data Analytics.
+
