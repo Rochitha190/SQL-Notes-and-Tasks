@@ -1,4 +1,4 @@
-# SQL Tasks & Practice
+# SQL Notes & Tasks
 
 This repository contains a collection of SQL notes, tasks, and practical exercises completed as part of my Data Analytics learning journey.
 
